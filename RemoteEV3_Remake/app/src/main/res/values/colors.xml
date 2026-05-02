@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color Palette - Dark Theme -->
+    <color name="md_theme_primary">#FFB74D</color>
+    <color name="md_theme_onPrimary">#633900</color>
+    <color name="md_theme_primaryContainer">#854E00</color>
+    <color name="md_theme_onPrimaryContainer">#FFDAB8</color>
+    
+    <color name="md_theme_secondary">#C6C5A2</color>
+    <color name="md_theme_onSecondary">#2F3016</color>
+    <color name="md_theme_secondaryContainer">#45462B</color>
+    <color name="md_theme_onSecondaryContainer">#E2E1BD</color>
+    
+    <color name="md_theme_tertiary">#A7D0BC</color>
+    <color name="md_theme_onTertiary">#0E3728</color>
+    <color name="md_theme_tertiaryContainer">#2A4E3E</color>
+    <color name="md_theme_onTertiaryContainer">#C3ECD9</color>
+    
+    <color name="md_theme_error">#FFB4AB</color>
+    <color name="md_theme_onError">#690005</color>
+    <color name="md_theme_errorContainer">#93000A</color>
+    <color name="md_theme_onErrorContainer">#FFDAD6</color>
+    
+    <color name="md_theme_background">#1F1B16</color>
+    <color name="md_theme_onBackground">#EBE1D6</color>
+    
+    <color name="md_theme_surface">#1F1B16</color>
+    <color name="md_theme_onSurface">#EBE1D6</color>
+    <color name="md_theme_surfaceVariant">#504636</color>
+    <color name="md_theme_onSurfaceVariant">#D4C5B1</color>
+    
+    <color name="md_theme_outline">#9D8F7D</color>
+    <color name="md_theme_outlineVariant">#504636</color>
+    
+    <color name="md_theme_inverseSurface">#EBE1D6</color>
+    <color name="md_theme_inverseOnSurface">#34302A</color>
+    <color name="md_theme_inversePrimary">#A85E00</color>
+    
+    <!-- Custom colors for controller -->
+    <color name="controller_bg">#2D2D2D</color>
+    <color name="controller_axis">#666666</color>
+    <color name="controller_pointer">#FFB74D</color>
+    <color name="card_bg">#2D2D2D</color>
+</resources>
